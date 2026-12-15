@@ -1,4 +1,4 @@
-# SetPilot — Research Case Study
+# SetPilot - Research Case Study
 
 **Multi-sided digital platforms · Stakeholder management · AI-supported governance · Sustainable value creation**
 
@@ -43,6 +43,6 @@ The product source, infrastructure, private data and commercial intellectual pro
 
 ## Author
 
-Ali Khalessi — MSc Information Technology student, Åbo Akademi University; MBA, International Business Management.
+Ali Khalessi - MSc Information Technology student, Åbo Akademi University; MBA, International Business Management.
 
 [Research profile](https://github.com/alikhalessi) · [ORCID](https://orcid.org/0009-0002-3151-4605)
