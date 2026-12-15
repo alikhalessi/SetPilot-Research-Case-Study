@@ -36,3 +36,17 @@ Entrepreneurship provides an opportunity to study platform evolution in practice
 - The feasibility and value of AI support remain open questions.
 - Business data, production architecture, credentials, user records and proprietary source code are excluded.
 - No operational security audit, commercial validation or sustainability assessment is claimed.
+
+## Proposed DSR process
+
+```mermaid
+flowchart TD
+  P[Problem identification] --> O[Define objectives]
+  O --> D[Design and development]
+  D --> M[Demonstration with suitable scenarios]
+  M --> E[Evaluation against criteria]
+  E --> C[Communicate evidence and limitations]
+  E --> D
+```
+
+The diagram adapts the design science process described by Peffers et al. (2007) to a prospective SetPilot study. No stage is claimed to be completed solely because it appears here. See [research foundations](research-foundations.md).
