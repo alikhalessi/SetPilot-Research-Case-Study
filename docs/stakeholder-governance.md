@@ -28,3 +28,25 @@ Potential artifact components include transparent rules, a stakeholder feedback 
 | Technical | Reliability, privacy, maintainability and security |
 
 Balancing interests does not mean equal outcomes or eliminating conflict. Trade-offs require explicit criteria, justification and evaluation over time. Short-term growth alone does not demonstrate sustainable value creation.
+
+## Conceptual stakeholder ecosystem
+
+```mermaid
+flowchart TD
+  A[Athletes] <-->|Participation and services| P[Platform]
+  C[Coaches] <-->|Service provision| P
+  G[Gym operators] <-->|Coordination| P
+  O[Platform owner] <-->|Rules and resources| P
+  A --> R[Stakeholder input]
+  C --> R
+  G --> R
+  O --> R
+  R --> H[Human-governed trade-off review]
+  H --> D[Documented decision and reasons]
+  D --> E[Evaluate effects and revisit]
+  E --> R
+```
+
+This is a conceptual stakeholder map and governance feedback loop. Relationships are proposed analytical categories, not verified commercial arrangements or implemented software features.
+
+[Research foundations and selected reading](research-foundations.md).
