@@ -20,6 +20,7 @@ The proposed ecosystem connects complementary groups whose participation may cre
 - [Platform governance, AI support and sustainable value creation](docs/stakeholder-governance.md#governance-design)
 - [Design science research and evaluation plan](docs/research-design.md)
 - [Technology entrepreneurship, limitations and publication boundaries](docs/research-design.md#founder-researcher-role)
+- [Research foundations and selected academic references](docs/research-foundations.md)
 
 ## Conceptual research cycle
 
